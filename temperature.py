@@ -5,4 +5,5 @@ elif temp<=30:
     status="normal"
 else:
     status="hot"
-    print("temperature in c")
+    fahrenheit=(temp*9/5)+32
+    print("temperature in fahrenheit:")
